@@ -16,6 +16,6 @@ Beginner-friendly learning notes and documentation templates.
 Use only an application you own or an instructor-approved training sandbox. Do not test public websites, other people's accounts, or systems without explicit authorization. This is a learning starter pack, not evidence that any real system was tested.
 
 ### Student details
-- Student: [Your Name]
+- Student: Parkavi.V
 - Internship: Codomax Digital Solutions
 - Module: 03 – Web Application Security
