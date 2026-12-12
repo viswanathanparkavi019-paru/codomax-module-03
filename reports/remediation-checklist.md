@@ -1,0 +1,13 @@
+# Remediation Checklist
+- [ ] Confirm the issue and authorized scope.
+- [ ] Identify the root cause.
+- [ ] Enforce server-side authorization for protected actions and objects.
+- [ ] Use parameterized queries and safe data-access APIs.
+- [ ] Apply context-aware output encoding and safe templating.
+- [ ] Protect authentication and session lifecycle.
+- [ ] Set suitable Secure, HttpOnly, and SameSite cookie attributes.
+- [ ] Remove unnecessary services, default accounts, and verbose production errors.
+- [ ] Keep frameworks and dependencies supported and updated.
+- [ ] Keep secrets out of source code and logs.
+- [ ] Add regression tests for corrected behavior.
+- [ ] Retest in the approved lab and document results.
