@@ -1,0 +1,9 @@
+timestamp,source_ip,username,event_type,status
+2026-12-01 09:00:00,192.0.2.10,alex,login_success,success
+2026-12-01 09:04:00,198.51.100.23,guest,login_failed,failed
+2026-12-01 09:05:00,198.51.100.23,guest,login_failed,failed
+2026-12-01 09:06:00,198.51.100.23,guest,login_failed,failed
+2026-12-01 09:10:00,192.0.2.15,admin,login_success,success
+2026-12-01 09:15:00,192.0.2.10,file_user,file_access,success
+2026-12-01 09:20:00,203.0.113.7,alex,login_success,success
+2026-12-01 09:25:00,203.0.113.7,alex,login_failed,failed

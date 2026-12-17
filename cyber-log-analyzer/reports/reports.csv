@@ -1,0 +1,3 @@
+severity,finding,source_ip,details
+Medium,Repeated failed login attempts,198.51.100.23,3 failed login events (threshold: 3)
+Review,Successful admin login,192.0.2.15,Successful admin login at 2026-12-01 09:10:00
