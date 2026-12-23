@@ -3,6 +3,9 @@ import streamlit as st
 from analyzer import analyze_logs, load_logs
 from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent
+logs = load_logs(BASE_DIR / "data" / "sample_logs.csv")
+
 st.set_page_config(page_title="Cyber Log Analyzer", page_icon="🛡️", layout="wide")
 st.title("🛡️ Cyber Log Analyzer")
 st.caption("A beginner-friendly dashboard for reviewing sample security logs.")
