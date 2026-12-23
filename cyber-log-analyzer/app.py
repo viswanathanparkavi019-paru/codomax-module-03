@@ -1,6 +1,7 @@
 import pandas as pd
 import streamlit as st
 from analyzer import analyze_logs, load_logs
+from pathlib import Path
 
 st.set_page_config(page_title="Cyber Log Analyzer", page_icon="🛡️", layout="wide")
 st.title("🛡️ Cyber Log Analyzer")
@@ -19,7 +20,8 @@ if uploaded:
         st.error(f"Could not read this CSV: {exc}")
         st.stop()
 else:
-    logs = load_logs("data/sample_logs.csv")
+    BASE_DIR = Path(__file__).resolve().parent
+    logs = load_logs(BASE_DIR / "data" / "sample_logs.csv")
     st.caption("Showing the included synthetic sample data. Upload your own authorized CSV to explore.")
 
 findings = analyze_logs(logs)
